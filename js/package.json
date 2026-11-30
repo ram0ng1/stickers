@@ -14,7 +14,7 @@
     "@types/file-saver": "^2.0.7",
     "cross-env": "^10.1.0",
     "flarum-tsconfig": "^2.0.0",
-    "flarum-webpack-config": "^3.1.0",
+    "flarum-webpack-config": "^3.1.1",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
     "webpack": "^5.113.0",
